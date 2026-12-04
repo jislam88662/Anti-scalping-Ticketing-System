@@ -1,0 +1,92 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="2cdLROUmEL0SEpyrbDUv">
+    <mxGraphModel dx="540" dy="618" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="2339" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pKFvLG3wKkubIsEUuulT-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h1&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;SSD-UC-12 : Generate Sales and Attendance Report&lt;/font&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="30" width="370" x="80" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value=":Pulse System" vertex="1">
+          <mxGeometry height="440" width="100" x="410" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="440" width="20" x="60" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Event Organizer" vertex="1">
+          <mxGeometry height="30" width="90" x="36" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-6" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="alt" vertex="1">
+          <mxGeometry height="160" width="520" x="5" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-9" edge="1" parent="1" source="pKFvLG3wKkubIsEUuulT-3" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="pKFvLG3wKkubIsEUuulT-2" value="requestSalesAndAttendanceReport(eventID,dateRange)">
+          <mxGeometry relative="1" width="80" x="0.0282" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="264.4999999999998" y="182" />
+            </Array>
+            <mxPoint x="350" y="182" as="sourcePoint" />
+            <mxPoint x="430" y="182" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-10" edge="1" parent="1" source="pKFvLG3wKkubIsEUuulT-2" style="html=1;verticalAlign=bottom;endArrow=classic;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;" target="pKFvLG3wKkubIsEUuulT-3" value="reportGenerated (salesMetrics , attendanceData)">
+          <mxGeometry relative="1" x="-0.0282" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="264.4999999999998" y="242" />
+            </Array>
+            <mxPoint x="430" y="242" as="sourcePoint" />
+            <mxPoint x="350" y="242" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[report data available]" vertex="1">
+          <mxGeometry height="20" width="120" x="80" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-12" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.997;entryY=0.471;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.001;exitY=0.491;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="4.480000000000018" y="270.3799999999999" as="sourcePoint" />
+            <mxPoint x="523.4399999999998" y="266.78" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-13" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=classic;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;" value="noDataAvailable(reason)">
+          <mxGeometry relative="1" x="-0.0282" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="264.5" y="321" />
+            </Array>
+            <mxPoint x="460" y="321" as="sourcePoint" />
+            <mxPoint x="69" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[else / no sales or attendance data yet]" vertex="1">
+          <mxGeometry height="20" width="220" x="74" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-16" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="opt" vertex="1">
+          <mxGeometry height="100" width="520" x="5" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[organizer chooses to export report ]&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="206" x="74" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-18" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="69.49999999999989" y="435.9999999999998" as="sourcePoint" />
+            <mxPoint x="459.5" y="435.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="exportReport(reportID,format)" vertex="1">
+          <mxGeometry height="30" width="120" x="210" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="pKFvLG3wKkubIsEUuulT-20" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=classic;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;" value="exportedFile(fileURL)">
+          <mxGeometry relative="1" x="-0.0282" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="265.5" y="476" />
+            </Array>
+            <mxPoint x="461" y="476" as="sourcePoint" />
+            <mxPoint x="70" y="476" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

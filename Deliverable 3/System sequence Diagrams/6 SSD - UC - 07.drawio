@@ -1,0 +1,101 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="xWXbGqwfDK74mFTFM3Zx">
+    <mxGraphModel dx="736" dy="611" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="2339" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YT8HifuH24KnWpmnk6VC-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="460" width="20" x="90" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value=":Pulse System" vertex="1">
+          <mxGeometry height="460" width="100" x="340" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-3" edge="1" parent="1" source="YT8HifuH24KnWpmnk6VC-1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YT8HifuH24KnWpmnk6VC-2" value="requestRefund(ticketID)">
+          <mxGeometry relative="1" width="80" x="0.1793" as="geometry">
+            <Array as="points">
+              <mxPoint x="244.5" y="198" />
+            </Array>
+            <mxPoint x="230" y="198" as="sourcePoint" />
+            <mxPoint x="310" y="198" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-4" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="alt" vertex="1">
+          <mxGeometry height="310" width="480" x="30" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-5" edge="1" parent="1" source="YT8HifuH24KnWpmnk6VC-2" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YT8HifuH24KnWpmnk6VC-1" value="refundAccepted(refundAmount , refundStatus)">
+          <mxGeometry relative="1" x="-0.0379" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="244.5" y="280" />
+            </Array>
+            <mxPoint x="310" y="280" as="sourcePoint" />
+            <mxPoint x="230" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-6" edge="1" parent="1" source="YT8HifuH24KnWpmnk6VC-2" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YT8HifuH24KnWpmnk6VC-1" value="refundDenied(denialReason)">
+          <mxGeometry relative="1" x="-0.1793" as="geometry">
+            <Array as="points">
+              <mxPoint x="244.5" y="351" />
+            </Array>
+            <mxPoint x="310" y="351" as="sourcePoint" />
+            <mxPoint x="230" y="351" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-9" edge="1" parent="1" style="endArrow=none;dashed=1;endFill=0;endSize=12;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1.004;entryY=0.472;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.002;exitY=0.472;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="29.039999999999964" y="307.12" as="sourcePoint" />
+            <mxPoint x="511.9200000000001" y="307.12" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-10" edge="1" parent="1" style="endArrow=none;dashed=1;endFill=0;endSize=12;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1.004;entryY=0.472;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.002;exitY=0.472;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="27.119999999999962" y="385" as="sourcePoint" />
+            <mxPoint x="510.00000000000006" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-11" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="refundDenied(denialReason)">
+          <mxGeometry relative="1" x="-0.1793" as="geometry">
+            <Array as="points">
+              <mxPoint x="245" y="433" />
+            </Array>
+            <mxPoint x="390" y="433" as="sourcePoint" />
+            <mxPoint x="100" y="433" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-12" edge="1" parent="1" style="endArrow=none;dashed=1;endFill=0;endSize=12;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1.004;entryY=0.472;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.002;exitY=0.472;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="29.119999999999962" y="461" as="sourcePoint" />
+            <mxPoint x="512" y="461" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-13" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="refundDenied(denialReason)">
+          <mxGeometry relative="1" x="-0.1793" as="geometry">
+            <Array as="points">
+              <mxPoint x="245" y="510" />
+            </Array>
+            <mxPoint x="390" y="510" as="sourcePoint" />
+            <mxPoint x="100" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[event postponed , ticket valid , within 30 days and not refunded yet ]&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="270" x="104" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[event neither postponed nor cancelled]" vertex="1">
+          <mxGeometry height="30" width="244" x="88" y="304" as="geometry" />
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[more than 30 days since the postponement]" vertex="1">
+          <mxGeometry height="30" width="254" x="96" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[ticket already refunded]" vertex="1">
+          <mxGeometry height="30" width="154" x="96" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="YT8HifuH24KnWpmnk6VC-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h1&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;SSD - UC-07 :Request Refund&lt;/font&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="30" width="280" x="100" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="RqimsXx0hsJXa9RtNlhV-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Fan" vertex="1">
+          <mxGeometry height="30" width="60" x="70" y="140" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
