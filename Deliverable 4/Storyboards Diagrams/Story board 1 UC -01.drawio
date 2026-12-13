@@ -1,0 +1,161 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="7chHftLLQ7o1TjPvdy1Q">
+    <mxGraphModel dx="3267" dy="2060" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-4" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=#c4c4c4;mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="225" width="400" x="30" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 36px;&quot;&gt;Story Board: UC-01 Verify Fan identity(Actor: Fan)&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="950" x="-20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;Main Flow&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="207.5" x="20" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-10" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=light-dark(#C4C4C4,#6666FF);mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="225" width="400" x="540" y="205.12" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-11" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=#c4c4c4;mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="225" width="400" x="1110" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-13" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=#c4c4c4;mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="225" width="342" x="1668" y="197.5" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-14" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Start Verification" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-15" edge="1" parent="1" source="D-9jPykl9Vlw2FVfdhkv-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.004;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=default;" target="D-9jPykl9Vlw2FVfdhkv-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="Click Start&amp;nbsp;&lt;div&gt;verification&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="455" y="267.5" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-17" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Submit" vertex="1">
+          <mxGeometry height="45" width="130" x="670" y="383" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-18" parent="1" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;align=left;spacingLeft=4;fontSize=17;labelPosition=right;shadow=0;labelPerimeter=1;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="National ID&amp;nbsp;" vertex="1">
+          <mxGeometry height="15" width="15" x="625" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-19" parent="1" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;align=left;spacingLeft=4;fontSize=17;labelPosition=right;shadow=0;labelPerimeter=1;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Passport" vertex="1">
+          <mxGeometry height="15" width="15" x="752.5" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-20" parent="1" style="strokeWidth=1;shadow=0;dashed=1;align=center;html=1;shape=mxgraph.mockup.text.textBox;align=left;fontSize=17;spacingLeft=4;spacingTop=-3;whiteSpace=wrap;mainText=;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Upload ID Image" vertex="1">
+          <mxGeometry height="30" width="150" x="660" y="297.5" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-21" parent="1" style="strokeWidth=1;shadow=0;dashed=1;align=center;html=1;shape=mxgraph.mockup.text.textBox;align=left;fontSize=17;spacingLeft=4;spacingTop=-3;whiteSpace=wrap;mainText=;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Take Live Selfie" vertex="1">
+          <mxGeometry height="30" width="150" x="660" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Verify your identity&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="207.5" x="126.25" y="257.5" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-23" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;strokeWidth=1;shape=mxgraph.mockup.misc.loading_circle_1;pointerEvents=1;labelPerimeter=1;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="56.25" width="60" x="1280" y="297.5" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="Checking your Documents....." vertex="1">
+          <mxGeometry height="15" width="190" x="1205" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="Click Submit" vertex="1">
+          <mxGeometry height="7.5" width="80" x="990" y="297.5" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-26" edge="1" parent="1" source="D-9jPykl9Vlw2FVfdhkv-10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.001;entryY=0.504;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=default;" target="D-9jPykl9Vlw2FVfdhkv-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Your Identity is verified&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="1745" y="297.5" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-28" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Browse Matches" vertex="1">
+          <mxGeometry height="43" width="150" x="1765" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-29" edge="1" parent="1" source="D-9jPykl9Vlw2FVfdhkv-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.007;entryY=0.535;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=default;" target="D-9jPykl9Vlw2FVfdhkv-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="Check Passes" vertex="1">
+          <mxGeometry height="30" width="60" x="1540" y="267.5" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-31" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;fontColor=default;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint y="480" as="sourcePoint" />
+            <mxPoint x="2486.666819254557" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-32" parent="1" style="text;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 36px;&quot;&gt;Alternative Flow: From Screen 3, When verification does not pass(Shown on UI -03)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="1352.5" x="47.5" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-33" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=light-dark(#C4C4C4,#6666FF);mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="242.5" width="390" x="47.5" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 1px; text-align: start; white-space: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22text%3Bhtml%3D1%3BwhiteSpace%3Dwrap%3BstrokeColor%3Dnone%3BfillColor%3Dnone%3Balign%3Dcenter%3BverticalAlign%3Dmiddle%3Brounded%3D0%3B%22%20value%3D%22%26lt%3Bb%26gt%3B%26lt%3Bfont%20style%3D%26quot%3Bfont-size%3A%2020px%3B%26quot%3B%26gt%3B1.%20UI-01%20Start%26lt%3B%2Ffont%26gt%3B%26lt%3B%2Fb%26gt%3B%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2230%22%20width%3D%22143.75%22%20x%3D%2230%22%20y%3D%22175.12%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 1px; text-align: start; white-space: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22text%3Bhtml%3D1%3BwhiteSpace%3Dwrap%3BstrokeColor%3Dnone%3BfillColor%3Dnone%3Balign%3Dcenter%3BverticalAlign%3Dmiddle%3Brounded%3D0%3B%22%20value%3D%22%26lt%3Bb%26gt%3B%26lt%3Bfont%20style%3D%26quot%3Bfont-size%3A%2020px%3B%26quot%3B%26gt%3B1.%20UI-01%20Start%26lt%3B%2Ffont%26gt%3B%26lt%3B%2Fb%26gt%3B%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2230%22%20width%3D%22143.75%22%20x%3D%2230%22%20y%3D%22175.12%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="1075" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-38" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Contact Support" vertex="1">
+          <mxGeometry height="50" width="150" x="160" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;This ID is already linked to another account.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="97.5" y="728.25" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-40" parent="1" style="shape=mxgraph.mockup.markup.redX;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="56.25" width="50" x="205" y="672" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-41" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=light-dark(#C4C4C4,#6666FF);mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="242.5" width="390" x="570" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-42" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Try Again" vertex="1">
+          <mxGeometry height="50" width="150" x="712.5" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;We couldn&#39;t validate this ID. Check it and try again.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="650" y="728.25" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-44" parent="1" style="shape=mxgraph.mockup.markup.redX;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="56.25" width="50" x="772.5" y="668" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;A. Duplicate Id&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="137.5" x="47.5" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-47" parent="1" style="text;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 18px;&quot;&gt;&lt;b&gt;B. Invalid ID&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="570" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-48" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=light-dark(#C4C4C4,#6666FF);mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="242.5" width="390" x="1060" y="622" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-49" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Back to Home" vertex="1">
+          <mxGeometry height="50" width="150" x="1190" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Pending manual review. We&#39;ll notify you&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="1126" y="738.25" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-51" parent="1" style="shape=mxgraph.mockup.markup.redX;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="56.25" width="50" x="1230" y="682" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-52" parent="1" style="text;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 18px;&quot;&gt;&lt;b&gt;C.Unclear Image&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="1046" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-53" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;labelPerimeter=1;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="45" width="50" x="1822" y="239.5" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-56" parent="1" style="shape=mxgraph.mockup.markup.redX;fillColor=#ff0000;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="70" width="80" x="175" y="661.13" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-57" parent="1" style="shape=mxgraph.mockup.markup.redX;fillColor=#ff0000;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="56.25" width="70" x="762.5" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-58" parent="1" style="shape=mxgraph.mockup.markup.redX;fillColor=#ff0000;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="70" width="80" x="1225" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-59" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;1. UI-01 Start&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="143.75" x="30" y="175.12" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;2. UI-01 Submit ID and Selfie&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="540" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;3-checking&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="1015" y="175.12" as="geometry" />
+        </mxCell>
+        <mxCell id="D-9jPykl9Vlw2FVfdhkv-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;4. UI-03 Verified&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="1600" y="167.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,185 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="v8fJLYrBr3Khqcp6IG-E">
+    <mxGraphModel dx="3050" dy="2575" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-1" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=#c4c4c4;mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="235" width="410" x="610" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 36px;&quot;&gt;Story Board: UC-03 Purchase a tickrt(Actor: Fan)&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="950" x="570" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;Main Flow&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="207.5" x="610" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-4" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=light-dark(#C4C4C4,#6666FF);mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="225" width="400" x="1130" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-5" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=#c4c4c4;mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="242.5" width="400" x="1700" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-6" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=#c4c4c4;mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="225" width="342" x="2258" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-7" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Football Matches" vertex="1">
+          <mxGeometry height="50" width="150" x="736" y="388" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-8" edge="1" parent="1" source="fyPTvOBmY1XDXOTwTErW-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.004;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=default;" target="fyPTvOBmY1XDXOTwTErW-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="Selects a match" vertex="1">
+          <mxGeometry height="30" width="60" x="1045" y="337.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-10" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Reserve seats" vertex="1">
+          <mxGeometry height="45" width="130" x="1260" y="453" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;What would you like to see?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="303.75" x="668.12" y="327.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Seats held for 10:00 500 EGP&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="357.5" x="1721.25" y="342.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="Fan ID verified" vertex="1">
+          <mxGeometry height="7.5" width="80" x="1580" y="367.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-19" edge="1" parent="1" source="fyPTvOBmY1XDXOTwTErW-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.001;entryY=0.504;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=default;" target="fyPTvOBmY1XDXOTwTErW-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Payment Successful!&lt;/font&gt;" vertex="1">
+          <mxGeometry height="21.5" width="240" x="2309" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-22" edge="1" parent="1" source="fyPTvOBmY1XDXOTwTErW-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.007;entryY=0.535;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=default;" target="fyPTvOBmY1XDXOTwTErW-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="payment succeeds" vertex="1">
+          <mxGeometry height="30" width="60" x="2130" y="337.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-24" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;fontColor=default;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint x="590" y="550" as="sourcePoint" />
+            <mxPoint x="3076.666819254557" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-25" parent="1" style="text;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 36px;&quot;&gt;Alternative Flow: A from Screen 2, B from screen 3&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="1352.5" x="637.5" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-26" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=light-dark(#C4C4C4,#6666FF);mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="242.5" width="390" x="637.5" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 1px; text-align: start; white-space: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22text%3Bhtml%3D1%3BwhiteSpace%3Dwrap%3BstrokeColor%3Dnone%3BfillColor%3Dnone%3Balign%3Dcenter%3BverticalAlign%3Dmiddle%3Brounded%3D0%3B%22%20value%3D%22%26lt%3Bb%26gt%3B%26lt%3Bfont%20style%3D%26quot%3Bfont-size%3A%2020px%3B%26quot%3B%26gt%3B1.%20UI-01%20Start%26lt%3B%2Ffont%26gt%3B%26lt%3B%2Fb%26gt%3B%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2230%22%20width%3D%22143.75%22%20x%3D%2230%22%20y%3D%22175.12%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 1px; text-align: start; white-space: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22text%3Bhtml%3D1%3BwhiteSpace%3Dwrap%3BstrokeColor%3Dnone%3BfillColor%3Dnone%3Balign%3Dcenter%3BverticalAlign%3Dmiddle%3Brounded%3D0%3B%22%20value%3D%22%26lt%3Bb%26gt%3B%26lt%3Bfont%20style%3D%26quot%3Bfont-size%3A%2020px%3B%26quot%3B%26gt%3B1.%20UI-01%20Start%26lt%3B%2Ffont%26gt%3B%26lt%3B%2Fb%26gt%3B%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2230%22%20width%3D%22143.75%22%20x%3D%2230%22%20y%3D%22175.12%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="1665" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-28" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Verify Identity" vertex="1">
+          <mxGeometry height="50" width="150" x="750" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;A valid Federation Fan ID is required for football matches.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="687.5" y="798.25" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-30" parent="1" style="shape=mxgraph.mockup.markup.redX;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="56.25" width="50" x="795" y="742" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-31" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=light-dark(#C4C4C4,#6666FF);mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="242.5" width="390" x="1160" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Those seats are no longer avaliable&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="1240" y="798.25" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-34" parent="1" style="shape=mxgraph.mockup.markup.redX;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="56.25" width="50" x="1362.5" y="738" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;A. Fan Id not Verified&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="195" x="637.5" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-36" parent="1" style="text;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 18px;&quot;&gt;&lt;b&gt;A2. Seats unavailable&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21.5" width="207.5" x="1160" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-37" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=light-dark(#C4C4C4,#6666FF);mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="242.5" width="390" x="1650" y="692" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-38" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Choose other Seats" vertex="1">
+          <mxGeometry height="43" width="177.5" x="1262.5" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Pending manual review. We&#39;ll notify you&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="1716" y="808.25" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-40" parent="1" style="shape=mxgraph.mockup.markup.redX;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="56.25" width="50" x="1820" y="752" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-41" parent="1" style="text;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;B1. card Declined&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="1636" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-42" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;labelPerimeter=1;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="45" width="50" x="2412" y="309.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-43" parent="1" style="shape=mxgraph.mockup.markup.redX;fillColor=#ff0000;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="70" width="80" x="803" y="728.25" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-44" parent="1" style="shape=mxgraph.mockup.markup.redX;fillColor=#ff0000;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="56.25" width="70" x="1342.5" y="728.25" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-45" parent="1" style="shape=mxgraph.mockup.markup.redX;fillColor=#ff0000;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="70" width="80" x="1815" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;1. Home&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="143.75" x="620" y="245.12" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;2. UI-04 Select seats&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="1130" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;3-UI -05 Payment&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="1636" y="245.12" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;4. UI-06 Confimation&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="2190" y="237.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-50" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Parties / Conerts" vertex="1">
+          <mxGeometry height="50" width="150" x="733" y="448" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Al Ahly SC vs Zamalek SC&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="303.75" x="1190" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;2 seats Total 500 egp&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="303.75" x="1178.13" y="377.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-53" parent="1" style="whiteSpace=wrap;html=1;" value="Card Number" vertex="1">
+          <mxGeometry height="43" width="240" x="1775" y="367.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-54" parent="1" style="whiteSpace=wrap;html=1;" value="Expiry" vertex="1">
+          <mxGeometry height="30" width="100" x="1760" y="427.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-55" parent="1" style="whiteSpace=wrap;html=1;" value="CVV" vertex="1">
+          <mxGeometry height="30" width="110" x="1920" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-56" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Pay Now" vertex="1">
+          <mxGeometry height="45" width="130" x="1840" y="466.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ticket ID: [ID]" vertex="1">
+          <mxGeometry height="21.5" width="100" x="2379" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-59" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Try Again" vertex="1">
+          <mxGeometry height="50" width="150" x="1780" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-60" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.window;align=left;verticalAlign=top;spacingLeft=8;strokeColor2=#008cff;strokeColor3=light-dark(#C4C4C4,#6666FF);mainText=;fontSize=17;labelBackgroundColor=none;whiteSpace=wrap;rounded=1;roundedPerimeter=1;" value="Pulse" vertex="1">
+          <mxGeometry height="242.5" width="390" x="2204" y="703.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;labelBackgroundColor=none;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Your 10-minute reservation expired. Seats released.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="303.75" x="2256.25" y="819.75" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-62" parent="1" style="shape=mxgraph.mockup.markup.redX;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="56.25" width="50" x="2374" y="763.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-63" parent="1" style="text;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;B2. Time Expired&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="2190" y="671.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-64" parent="1" style="shape=mxgraph.mockup.markup.redX;fillColor=#ff0000;html=1;shadow=0;whiteSpace=wrap;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="70" width="80" x="2369" y="746.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fyPTvOBmY1XDXOTwTErW-65" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;whiteSpace=wrap;labelBackgroundColor=none;rounded=1;roundedPerimeter=1;" value="Select Seats" vertex="1">
+          <mxGeometry height="50" width="150" x="2334" y="881.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
